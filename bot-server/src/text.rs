@@ -18,4 +18,4 @@ pub const BOW_AND_CROSSBOW_SUFFIX_DATA: &[&str] = &[
 pub const MACE_SUFFIX_DATA: &[&str] = &[]; //mace kill
 pub const SPLASH_POTION_SUFFIX_DATA: &[&str] = &[]; // pot kill
 
-// suffix and prefix data is stiched together like this "{victim} {prefix} who {suffix}"
+// suffix and prefix data is stiched together like this "{victim} {prefix} who {suffix} with {weapon}"
