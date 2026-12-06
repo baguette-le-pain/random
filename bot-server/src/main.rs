@@ -1,9 +1,7 @@
 use axum::{Json, Router, extract::State, http::StatusCode, routing::post};
-use dynfmt::{Format, SimpleCurlyFormat};
 use matrix_sdk::ruma::events::room::message::RoomMessageEventContent;
 use matrix_sdk::ruma::{OwnedEventId, OwnedRoomId};
-use std::net::SocketAddr;
-use std::{collections::HashMap, default, fs, option};
+use std::{collections::HashMap, fs};
 use subtle::ConstantTimeEq;
 
 use crate::text::{
@@ -34,6 +32,7 @@ struct CTX {
     config: Config,
     discord_conn: serenity::Client,
     matrix_conns: Vec<matrix_sdk::Client>,
+    matrix_notifier: NotifierEvent,
 }
 
 #[derive(serde::Deserialize)]

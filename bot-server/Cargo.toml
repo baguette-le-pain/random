@@ -9,6 +9,7 @@ axum = "0.8.9"
 craftping = "0.8.0"
 dynfmt = {version="0.2.0",features=["curly"]}
 matrix-sdk = "0.20.0"
+poise = "0.7.1"
 rand = "0.10.4"
 serde = { version = "1.0.229", features = ["derive"] }
 serenity = "0.12.5"
