@@ -1,0 +1,22 @@
+# Full link that death events are POSTed to, including the path.
+# "https://" is added if no scheme is given.
+sendUrl: "google.com/send-death/"
+
+# Sent as "api_key" in the JSON body of every request.
+apiKey: ""
+
+# Value of each item, used to compute "equipment_value" (victim) and
+# "aggressor_equipment_value" (attacker): the sum over that entity's armor and
+# held items (main hand and off hand), multiplied by stack size.
+# Items not listed are worth 0.
+itemValues:
+  - item: diamond_sword
+    value: 10
+  - item: diamond_helmet
+    value: 5
+  - item: diamond_chestplate
+    value: 8
+  - item: diamond_leggings
+    value: 7
+  - item: diamond_boots
+    value: 4

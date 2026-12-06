@@ -1,0 +1,5 @@
+name: random-mc-plugin
+version: '1.0.0'
+main: randomst.random.DeathWebhookPlugin
+api-version: '1.21.11'
+
