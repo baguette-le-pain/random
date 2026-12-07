@@ -5,9 +5,10 @@ edition = "2024"
 
 [dependencies]
 anyhow = "1.0.105"
-axum = "0.8.9"
+axum = {version="0.8.9",features=["macros"]}
 craftping = "0.8.0"
 dynfmt = {version="0.2.0",features=["curly"]}
+flurry = {version="0.5.2",features = ["serde"]}
 matrix-sdk = "0.20.0"
 poise = "0.7.1"
 rand = "0.10.4"
@@ -15,4 +16,5 @@ serde = { version = "1.0.229", features = ["derive"] }
 serenity = "0.12.5"
 subtle = "2.6.1"
 tokio = { version = "1.54.1", features = ["full", "rt-multi-thread"] }
+tokio-util = "0.7.20"
 toml = "1.2.3"
